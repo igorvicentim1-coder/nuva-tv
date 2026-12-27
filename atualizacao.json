@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.5",
-  "latestVersionCode": 15,
-  "mandatory": false,
-  "notes": "Atualização por dentro do app ativada e melhorias de estabilidade.",
-  "updateUrl": "https://raw.githubusercontent.com/igorvicentim1-coder/nuva-tv/main/NuvaTV-v1.5.apk"
+    "latestVersion": "1.6",
+    "latestVersionCode": 16,
+    "mandatory": false,
+    "notes": "Configura\u00e7\u00e3o remota: servidor, links de pagamento e avisos atualizam sem reinstalar. Melhorias de estabilidade.",
+    "updateUrl": "https://raw.githubusercontent.com/igorvicentim1-coder/nuva-tv/main/NuvaTV-v1.6.apk"
 }
