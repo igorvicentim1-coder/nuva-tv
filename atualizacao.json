@@ -1,7 +1,7 @@
 {
-    "latestVersion": "1.8",
-    "latestVersionCode": 18,
+    "latestVersion": "1.9",
+    "latestVersionCode": 19,
     "mandatory": false,
-    "notes": "Nova tela de Configurações: qualidade de vídeo, proporção da tela, legendas e próximo episódio automático. Player mais esperto: reconecta sozinho se a internet oscilar e retoma de onde você parou.",
-    "updateUrl": "https://raw.githubusercontent.com/igorvicentim1-coder/nuva-tv/main/NuvaTV-v1.8.apk"
+    "notes": "Tela inicial mais limpa e elegante, no visual Preto e neon das Configurações: botões discretos, atalhos compactos e destaque mais legível. Minha conta redesenhada com perfil, status, vencimento e atalhos organizados.",
+    "updateUrl": "https://raw.githubusercontent.com/igorvicentim1-coder/nuva-tv/main/NuvaTV-v1.9.apk"
 }
