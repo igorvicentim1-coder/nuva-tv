@@ -1,7 +1,7 @@
 {
-    "latestVersion": "1.7",
-    "latestVersionCode": 17,
+    "latestVersion": "1.8",
+    "latestVersionCode": 18,
     "mandatory": false,
-    "notes": "Aviso de vencimento na tela inicial, renova\u00e7\u00e3o em 1 toque no seu plano e bot\u00e3o para relatar problema pelo WhatsApp.",
-    "updateUrl": "https://raw.githubusercontent.com/igorvicentim1-coder/nuva-tv/main/NuvaTV-v1.7.apk"
+    "notes": "Nova tela de Configurações: qualidade de vídeo, proporção da tela, legendas e próximo episódio automático. Player mais esperto: reconecta sozinho se a internet oscilar e retoma de onde você parou.",
+    "updateUrl": "https://raw.githubusercontent.com/igorvicentim1-coder/nuva-tv/main/NuvaTV-v1.8.apk"
 }
